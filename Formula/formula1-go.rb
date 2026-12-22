@@ -5,21 +5,21 @@
 class Formula1Go < Formula
   desc "Command-line application to show Formula1 schedules, standings, and results"
   homepage "https://github.com/acifani/formula1-go"
-  version "1.3.8"
+  version "1.3.9"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/acifani/formula1-go/releases/download/v1.3.8/formula1-go_1.3.8_darwin_amd64.tar.gz"
-      sha256 "6e0040d016a07292879251078d2e9bbf52242ef6b6d408fb011e63fe096e2427"
+      url "https://github.com/acifani/formula1-go/releases/download/v1.3.9/formula1-go_1.3.9_darwin_amd64.tar.gz"
+      sha256 "e9bd06d02fcfda040b4cec685d2165f59e8129b72a9d02a39e4b21d5f31cca77"
 
       define_method(:install) do
         bin.install "f1go"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/acifani/formula1-go/releases/download/v1.3.8/formula1-go_1.3.8_darwin_arm64.tar.gz"
-      sha256 "00d1794a51a6fc933e022b76790fecba41fa1bfabe68e3161088276ed155ac07"
+      url "https://github.com/acifani/formula1-go/releases/download/v1.3.9/formula1-go_1.3.9_darwin_arm64.tar.gz"
+      sha256 "8a517a01e3cbccd9c3c9c6cdf20c528c8a123cce1bc867481991b5b753d1dd1d"
 
       define_method(:install) do
         bin.install "f1go"
@@ -29,15 +29,15 @@ class Formula1Go < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/acifani/formula1-go/releases/download/v1.3.8/formula1-go_1.3.8_linux_amd64.tar.gz"
-      sha256 "fa090b0d453e84a09599272bb0aaa4e7671dec782500188f3e162fb9f9178621"
+      url "https://github.com/acifani/formula1-go/releases/download/v1.3.9/formula1-go_1.3.9_linux_amd64.tar.gz"
+      sha256 "62d177d35fbbfd7c5feeca318c3318f504c02baf8040b6ae58b64e1cbdd3e916"
       define_method(:install) do
         bin.install "f1go"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/acifani/formula1-go/releases/download/v1.3.8/formula1-go_1.3.8_linux_arm64.tar.gz"
-      sha256 "d3ec55aab0af8d5b7b662cf9659c8cfd939e5cb29c6beee412d53f03796eb5af"
+      url "https://github.com/acifani/formula1-go/releases/download/v1.3.9/formula1-go_1.3.9_linux_arm64.tar.gz"
+      sha256 "6d8b4607cb8a04423cdeb4bb10db7bf1d7d6f491d8551d3d7bf936e5c8c5d948"
       define_method(:install) do
         bin.install "f1go"
       end
